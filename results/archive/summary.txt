@@ -1,0 +1,11 @@
+W=1.25e+10
+dt=3.07276e-11
+navg_cycles=600
+NPH=32
+Vscale=177.778
+powered_e_fluence_total=5071
+powered_e_fluence_in_window=2050
+powered_i_fluence_total=5224
+R_Q_window=0.39242
+Vcollapse=10
+secondary_emitted_powered=0
